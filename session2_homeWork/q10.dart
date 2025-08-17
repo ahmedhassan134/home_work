@@ -1,0 +1,1 @@
+// main function is used to know the start of programming code and compiler start excude code from it
